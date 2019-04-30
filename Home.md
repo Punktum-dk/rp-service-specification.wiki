@@ -6,5 +6,5 @@ This Wiki is aimed at supporting the RP Service specification.
 
 | RP              | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
-| Service version | 2.3.2       | 2.3.2         |
+| Service version | 2.5.0         | 2.5.0         |
 | Specification revision | [1.00](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.00) | [1.00](https://github.com/DK-Hostmaster/rp-service-specification/releases/tag/1.00) |
