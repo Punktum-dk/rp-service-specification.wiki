@@ -10,9 +10,9 @@ Secondarily the release introduces a new process for changing name servers for a
 
 More specific details are listed below.
 
-- The domain name registration/application form has been extended with the ability to specify managament model, it can be overridden per application, else it will use the default set for the registrar account (see below)
+- The domain name registration/application form has been extended with the ability to specify management model, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification#domain-name-application)
 
-- The domain name registration/application form has been extended with the ability to specify renewal policy, it can be overridden per application, else it will use the default set for the registrar account (see below)
+- The domain name registration/application form has been extended with the ability to specify renewal policy, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification#domain-name-application)
 
 - The registrar can specify the default management model for domain name applications, it can be overridden as mentioned above, else it will use the default specified on the registrar account. The standard default is registrant management, since this is the management model used prior to the introduction. It can be changed at the registrars convenience
 
