@@ -7,4 +7,4 @@ This Wiki is aimed at supporting the RP Service specification.
 | RP              | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
 | Service version | [3.0.0](https://github.com/DK-Hostmaster/rp-service-specification/wiki/Release-Notes#release-300-of-the-registrar-portal-service-rp) | [3.0.0](https://github.com/DK-Hostmaster/rp-service-specification/wiki/Release-Notes#release-300-of-the-registrar-portal-service-rp) |
-| Specification revision | [3.0](https://github.com/DK-Hostmaster/rp-service-specification) _draft_ | [3.0](https://github.com/DK-Hostmaster/rp-service-specification) _draft_ |
+| Specification revision | [3.0](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.0) | [3.0](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.0) |
