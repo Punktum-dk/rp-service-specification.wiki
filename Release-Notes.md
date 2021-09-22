@@ -10,9 +10,9 @@ Secondarily the release introduces a new process for changing name servers for a
 
 More specific details are listed below.
 
-- The domain name registration/application form has been extended with the ability to specify management model, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification#domain-name-application)
+- The domain name registration/application form has been extended with the ability to specify management model, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.0#domain-name-application)
 
-- The domain name registration/application form has been extended with the ability to specify renewal policy, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification#domain-name-application)
+- The domain name registration/application form has been extended with the ability to specify renewal policy, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.0#domain-name-application)
 
 - The registrar can specify the default management model for domain name applications, it can be overridden as mentioned above, else it will use the default specified on the registrar account. The standard default is registrant management, since this is the management model used prior to the introduction. It can be changed at the registrars convenience
 
@@ -21,3 +21,13 @@ More specific details are listed below.
 - Support for removal of DSRECORD ownership, providing a more flexible and transparent model for enabling and disabling DNSSEC and handling DSRECORDs
 
 - Removal of the DNSSEC switch to enable and disable DNSSEC. This is now handled implicitly by the precence of DSRECORDs, see above
+
+- The process for changing period for a domain name as billing contact, no longer requires the acknowledgement of the proxy or registrant
+
+- The ID-control requirement has been cemented in more business procesess, so for a domain name where the registrant has not met ID-control requirements, it is not possible to:
+
+  - Change registrar
+  - Change billing
+  - Change admin/proxy
+  - Restore domain
+  - Change registrant (owner change)
