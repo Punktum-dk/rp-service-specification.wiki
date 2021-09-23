@@ -2,6 +2,12 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.0.1 of the Registrar Portal Service (RP)
+
+- A wrong text explanation in regard to glue records
+- The contents of Danish text when listing products. RP is always in English
+- The error message for the PowerBI integration, which is in Danish. RP is always in English
+
 # Release 3.0.0 of the Registrar Portal Service (RP)
 
 This major release primarily introduces support for registrar/registrant management model. The article "[New basis for collaboration between registrars and DK Hostmaster](https://www.dk-hostmaster.dk/en/new-basis-collaboration-between-registrars-and-dk-hostmaster)" outlines the overall concept.
