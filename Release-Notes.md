@@ -2,15 +2,25 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.0.3 of the Registrar Portal Service (RP)
+
+This is an major bug fix release
+
+- It addresses the issue with lacking ability to enable 2FA (2-factor authentication) for both single users and on policy level for the registrar account
+
 # Release 3.0.2 of the Registrar Portal Service (RP)
 
-- This is a minor maintenance release, removing obsolete email address and fax number from website footer and other places
+This is a minor maintenance release
+
+- Removing obsolete email address and fax number from website footer and other relevant places
 
 # Release 3.0.1 of the Registrar Portal Service (RP)
 
-- A wrong text explanation in regard to glue records
-- The contents of Danish text when listing products. RP is always in English
-- The error message for the PowerBI integration, which is in Danish. RP is always in English
+This is a minor bug fix release, with primarily language and text corrections
+
+- The text explanation in regard to glue records was not correct and too strict
+- The listing products would contain Danish, this has been corrected to English, since RP only supports English
+- The error message for the PowerBI integration was emitted in Danish, this has been corrected to English, since RP only supports English
 
 # Release 3.0.0 of the Registrar Portal Service (RP)
 
