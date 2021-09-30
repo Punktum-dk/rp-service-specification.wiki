@@ -2,6 +2,10 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.0.2 of the Registrar Portal Service (RP)
+
+- This is a minor maintenance release, removing obsolete email address and fax number from website footer and other places
+
 # Release 3.0.1 of the Registrar Portal Service (RP)
 
 - A wrong text explanation in regard to glue records
