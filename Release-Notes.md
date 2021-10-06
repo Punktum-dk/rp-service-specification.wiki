@@ -2,6 +2,12 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.0.4 of the Registrar Portal Service (RP)
+
+This in a minor bug fix release
+
+- In the Registrar portal archived account transactions showed nothing if start or end dates for the query are changed, this has now been addressed
+
 # Release 3.0.3 of the Registrar Portal Service (RP)
 
 This is an major bug fix release
