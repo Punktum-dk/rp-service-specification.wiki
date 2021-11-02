@@ -8,6 +8,12 @@ This is a minor bug fix release, it addresses:
 
 - An issue where accept of name server roles would time out and fail. This is listed on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" as \#9776
 
+- Issues in regard to risk assessment, where requests for ID-control would be generated, when not deemed necessary
+
+- Issue with filtering on periods in the WHOIS search used in the Registrar Portal has been fixed
+
+- Manual renewals for registrar managed domain names no longer send an email to the registrant
+
 - UI text change, where the use of the word transfer could be confusing, due to it's previous use for owner change
 
 - UI text change to receipt for process for becoming billing contact
