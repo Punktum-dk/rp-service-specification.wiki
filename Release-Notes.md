@@ -2,6 +2,18 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.0.5 of the Registrar Portal Service (RP)
+
+This is a minor bug fix release, it addresses:
+
+- An issue where accept of name server roles would time out and fail. This is listed on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" as \#9776
+
+- UI text change, where the use of the word transfer could be confusing, due to it's previous use for owner change
+
+- UI text change to receipt for process for becoming billing contact
+
+- UI improvement to status indication in domain listing
+
 # Release 3.0.4 of the Registrar Portal Service (RP)
 
 This in a minor bug fix release
