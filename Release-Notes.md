@@ -2,6 +2,14 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.0.6 of the Registrar Portal Service (RP)
+
+This is a minor bug fix release, it addresses:
+
+- Accept of role would sometimes result in an database error, the operation would succeed, but the communication to the use would fail
+
+- The status of cancelled for a domain name was missing as a serach criteria, it has now been added
+
 # Release 3.0.5 of the Registrar Portal Service (RP)
 
 This is a minor bug fix release, it addresses:
