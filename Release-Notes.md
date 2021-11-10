@@ -8,7 +8,7 @@ This is a minor bug fix release, it addresses:
 
 - Accept of role would sometimes result in an database error, the operation would succeed, but the communication to the use would fail
 
-- The status of cancelled for a domain name was missing as a serach criteria, it has now been added
+- The status of cancelled for a domain name was missing as a search criteria, it has now been added
 
 # Release 3.0.5 of the Registrar Portal Service (RP)
 
