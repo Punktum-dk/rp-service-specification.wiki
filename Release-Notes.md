@@ -14,7 +14,7 @@ A feature and bug fix release
 
 - For the same feature (above) we have disabled the notification from DK Hostmaster to the registrant, any necessary communication is expected handled by the registrar
 
-- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [RP service specifcation version 3.1](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.1)
+- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [RP service specifcation version 3.1](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.1). Do note the implemenation is backwards compatible so already issued and active authorizations are still supported
 
 - We have disabled the ability to do a change of registrant to the existing registrant, so an error message is displayed instead
 
