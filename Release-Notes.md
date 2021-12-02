@@ -4,7 +4,7 @@ Historic releases will not be added at this time.
 
 # Release 3.1.0 of the Registrar Portal Service (RP)
 
-A minor feature and bug fix release
+A feature and bug fix release
 
 - We have addressed the issue of the expiry dates being dependent on the status of the underlying financial transactions. The expiry dates are now only updated when the period is changed by renewals or cancellations. This addresses the issue on "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed as \#9902
 
