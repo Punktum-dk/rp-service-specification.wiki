@@ -2,6 +2,30 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.1.0 of the Registrar Portal Service (RP)
+
+A minor feature and bug fix release
+
+- We have addressed the issue of the expiry dates being dependent on the status of the underlying financial transactions. The expiry dates are now only updated when the period is changed by renewals or cancellations. This addresses the issue on "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed as \#9902
+
+- We observed that the export facility in the PoweBI integration displaying reports to the registrars, did not work. This has now been fixed and it should be possible to export directly from the intergration
+
+- We have adjusted the business rules in relation to editing registrants under registrar management, so this is now possible via EPP and the registrar portal (RP) as the proxy role. This addresses the issue on "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed as \#9944
+
+- For the same feature (above) we have disabled the notification from DK Hostmaster to the registrant, any necessary communication is expected handled by the registrar
+
+- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [RP service specifcation version 3.1](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.1)
+
+- We have disabled the ability to do a change of registrant to the existing registrant, so an error message is displayed instead
+
+- Unlinking of WHOIS handles from a registrar account is now handled as a background process, so the operation does not time out
+
+- We have improved the implementation of the integration with background workers, so this is more stable
+
+- Correction to TLD handling where some TLDs where not recognized
+
+- In addition some GUI and text adjustments to explicitly clarify the use of the term 'transfer'
+
 # Release 3.0.6 of the Registrar Portal Service (RP)
 
 This is a minor bug fix release, it addresses:
