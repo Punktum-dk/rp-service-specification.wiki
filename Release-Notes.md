@@ -8,7 +8,7 @@ A feature and bug fix release
 
 - We have addressed the issue of the expiry dates being dependent on the status of the underlying financial transactions. The expiry dates are now updated only when the period is changed by renewals or cancellations. This addresses the issue on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" listed identified as \#9902
 
-- We observed that the export facility in our PoweBI integration, displaying reports to the registrars, did not work. This has now been fixed and it should be possible to export directly from the intergration
+- We observed that the export facility in our PowerBI integration, displaying reports to the registrars, did not work. This has now been fixed and it should be possible to export directly from the intergration
 
 - We have adjusted the business rules in relation to editing registrants under registrar management, so this is now possible via EPP and the registrar portal (RP) as the proxy role. This addresses the issue on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" list, identified as \#9944
 
