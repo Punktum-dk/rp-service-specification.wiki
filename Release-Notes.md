@@ -2,6 +2,15 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.2.0 of the Registrar Portal Service (RP)
+
+- Allow manual renewal up to the expiration date for a domain [known issue #10288]
+- Correction of error in RP when attempting to redelegate domain to 3 or more nameservers, where 1 nameserver is inactive
+- Correction of output error in RP when approving change of nameservers initiated using NSU service
+- Correction of file naming when downloading invoices as PDF via RP
+- Various minor layout and error corrections
+
+
 # Release 3.1.0 of the Registrar Portal Service (RP)
 
 A feature and bug fix release
