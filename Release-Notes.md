@@ -2,6 +2,12 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 Historic releases will not be added at this time.
 
+# Release 3.4.0 of the Registrar Portal Service (RP)
+
+- Required changes to support upgraded database infrastructure
+- Improved payment setting handling
+- Various minor layout and error corrections
+
 # Release 3.3.0 of the Registrar Portal Service (RP)
 
 - Some registrars are lacking the ability to add name servers and name server administrators to their registrar account in the registrar portal. This is when no WHOIS handle pointing to name server administrator is linked to their account. [known issue #9941]
