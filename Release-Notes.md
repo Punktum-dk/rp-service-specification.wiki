@@ -1,6 +1,12 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
-Historic releases will not be added at this time.
+# Release 3.5.0 of the Registrar Portal Service (RP)
+
+- Improvements to existing user match on user creation (RP)
+- Enable auto/force option on user creation (RP)
+- Registration of nameservers on non .dk domains not allowed (RP - known issue #11317)
+- Error on Authinfo tokens issued for domains with VID service (RP - known issue #11489)
+- Various minor layout and error corrections (RP)
 
 # Release 3.4.0 of the Registrar Portal Service (RP)
 
