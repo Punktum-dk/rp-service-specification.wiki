@@ -1,5 +1,11 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
+# Release 3.6.0 of the Registrar Portal Service (RP)
+
+- Allow only cancellation on todays date for non-activated domains
+- Bug fix related to account and portfolio reporting
+- Various minor layout and error corrections
+
 # Release 3.5.0 of the Registrar Portal Service (RP)
 
 - Improvements to existing user match on user creation (RP)
