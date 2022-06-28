@@ -1,5 +1,9 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
+# Release 3.7.0 of the Registrar Portal Service (RP)
+
+- Enable usage of alternate registrar email for receiving financial documents [known issue #10511]
+
 # Release 3.6.0 of the Registrar Portal Service (RP)
 
 - Allow only cancellation on todays date for non-activated domains
