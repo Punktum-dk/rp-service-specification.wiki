@@ -1,5 +1,12 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
+# Release 3.8.0 of the Registrar Portal Service (RP)
+
+- Customer support form embedded in portal
+- Asynchronous processing of creating, updating and deleting portal and service users
+- Not possible to update contact information or contact details
+- Various minor layout and error corrections
+
 # Release 3.7.0 of the Registrar Portal Service (RP)
 
 - Enable usage of alternate registrar email for receiving financial documents [known issue #10511]
