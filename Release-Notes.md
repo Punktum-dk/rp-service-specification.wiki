@@ -1,5 +1,13 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
+# Release 3.9.0 of the Registrar Portal Service (RP)
+- Improvements related to domain restore
+- Invoice specifications not accessible in registrar portal [known issue #1981]
+- Using external source for validation of EAN number (electonic invoice address for public Danish, Greenland og Faeroese institutions)
+- Download all financial documents for selected period in one click
+- Internal redelegation failing
+- Various minor layout and error corrections
+
 # Release 3.8.0 of the Registrar Portal Service (RP)
 
 - Customer support form embedded in portal
