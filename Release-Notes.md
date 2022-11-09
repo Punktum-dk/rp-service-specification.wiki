@@ -1,6 +1,15 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
-# Release 3.9.0 of the Registrar Portal Service (RP)
+# Planned
+
+## Release 3.10.0 of the Registrar Portal Service (RP)
+- Known issue 1956: Enable registrar alerts on prepaid balance
+- Internal workflow improvements
+- Various minor layout and error corrections
+
+# Completed
+
+## Release 3.9.0 of the Registrar Portal Service (RP)
 - Improvements related to domain restore
 - Invoice specifications not accessible in registrar portal [known issue #1981]
 - Using external source for validation of EAN number (electonic invoice address for public Danish, Greenland og Faeroese institutions)
@@ -8,24 +17,24 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Internal redelegation failing
 - Various minor layout and error corrections
 
-# Release 3.8.0 of the Registrar Portal Service (RP)
+## Release 3.8.0 of the Registrar Portal Service (RP)
 
 - Customer support form embedded in portal
 - Asynchronous processing of creating, updating and deleting portal and service users
 - Not possible to update contact information or contact details
 - Various minor layout and error corrections
 
-# Release 3.7.0 of the Registrar Portal Service (RP)
+## Release 3.7.0 of the Registrar Portal Service (RP)
 
 - Enable usage of alternate registrar email for receiving financial documents [known issue #10511]
 
-# Release 3.6.0 of the Registrar Portal Service (RP)
+## Release 3.6.0 of the Registrar Portal Service (RP)
 
 - Allow only cancellation on todays date for non-activated domains
 - Bug fix related to account and portfolio reporting
 - Various minor layout and error corrections
 
-# Release 3.5.0 of the Registrar Portal Service (RP)
+## Release 3.5.0 of the Registrar Portal Service (RP)
 
 - Improvements to existing user match on user creation (RP)
 - Enable auto/force option on user creation (RP)
@@ -33,13 +42,13 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Error on Authinfo tokens issued for domains with VID service (RP - known issue #11489)
 - Various minor layout and error corrections (RP)
 
-# Release 3.4.0 of the Registrar Portal Service (RP)
+## Release 3.4.0 of the Registrar Portal Service (RP)
 
 - Required changes to support upgraded database infrastructure
 - Improved payment setting handling
 - Various minor layout and error corrections
 
-# Release 3.3.0 of the Registrar Portal Service (RP)
+## Release 3.3.0 of the Registrar Portal Service (RP)
 
 - Some registrars are lacking the ability to add name servers and name server administrators to their registrar account in the registrar portal. This is when no WHOIS handle pointing to name server administrator is linked to their account. [known issue #9941]
 - Correction of file handling when downloading invoices
@@ -47,7 +56,7 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Receipt to former nameserver administrator on completed redelegation
 - Various minor layout and error corrections
 
-# Release 3.2.0 of the Registrar Portal Service (RP)
+## Release 3.2.0 of the Registrar Portal Service (RP)
 
 - Allow manual renewal up to the expiration date for a domain [known issue #10288]
 - Correction of error in RP when attempting to redelegate domain to 3 or more nameservers, where 1 nameserver is inactive
@@ -56,7 +65,7 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Various minor layout and error corrections
 
 
-# Release 3.1.0 of the Registrar Portal Service (RP)
+## Release 3.1.0 of the Registrar Portal Service (RP)
 
 A feature and bug fix release
 
@@ -80,7 +89,7 @@ A feature and bug fix release
 
 - In addition some GUI and text adjustments to explicitly clarify the use of the term 'transfer'
 
-# Release 3.0.6 of the Registrar Portal Service (RP)
+## Release 3.0.6 of the Registrar Portal Service (RP)
 
 This is a minor bug fix release, it addresses:
 
@@ -88,7 +97,7 @@ This is a minor bug fix release, it addresses:
 
 - The status of cancelled for a domain name was missing as a search criteria, it has now been added
 
-# Release 3.0.5 of the Registrar Portal Service (RP)
+## Release 3.0.5 of the Registrar Portal Service (RP)
 
 This is a minor bug fix release, it addresses:
 
@@ -106,25 +115,25 @@ This is a minor bug fix release, it addresses:
 
 - UI improvement to status indication in domain listing
 
-# Release 3.0.4 of the Registrar Portal Service (RP)
+## Release 3.0.4 of the Registrar Portal Service (RP)
 
 This in a minor bug fix release
 
 - In the Registrar portal archived account transactions showed nothing if start or end dates for the query are changed, this has now been addressed
 
-# Release 3.0.3 of the Registrar Portal Service (RP)
+## Release 3.0.3 of the Registrar Portal Service (RP)
 
 This is an major bug fix release
 
 - It addresses the issue with lacking ability to enable 2FA (2-factor authentication) for both single users and on policy level for the registrar account
 
-# Release 3.0.2 of the Registrar Portal Service (RP)
+## Release 3.0.2 of the Registrar Portal Service (RP)
 
 This is a minor maintenance release
 
 - Removing obsolete email address and fax number from website footer and other relevant places
 
-# Release 3.0.1 of the Registrar Portal Service (RP)
+## Release 3.0.1 of the Registrar Portal Service (RP)
 
 This is a minor bug fix release, with primarily language and text corrections
 
@@ -132,7 +141,7 @@ This is a minor bug fix release, with primarily language and text corrections
 - The listing products would contain Danish, this has been corrected to English, since RP only supports English
 - The error message for the PowerBI integration was emitted in Danish, this has been corrected to English, since RP only supports English
 
-# Release 3.0.0 of the Registrar Portal Service (RP)
+## Release 3.0.0 of the Registrar Portal Service (RP)
 
 This major release primarily introduces support for registrar/registrant management model. The article "[New basis for collaboration between registrars and DK Hostmaster](https://www.dk-hostmaster.dk/en/new-basis-collaboration-between-registrars-and-dk-hostmaster)" outlines the overall concept.
 
