@@ -2,12 +2,19 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 
 # Planned
 
+## Release 3.11.0 of the Registrar Portal Service (RP)
+### Features
+- Known issue 2142: Allow transfer to registrar handling without triggering ID control
+### Big fixes
+- Known issue 2147: Error when attempting renew via registrar portal
+- Various minor layout and bug fixes
+
+# Completed
+
 ## Release 3.10.0 of the Registrar Portal Service (RP)
 - Known issue 1956: Enable registrar alerts on prepaid balance
 - Internal workflow improvements
 - Various minor layout and error corrections
-
-# Completed
 
 ## Release 3.9.0 of the Registrar Portal Service (RP)
 - Improvements related to domain restore
