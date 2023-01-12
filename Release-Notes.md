@@ -1,15 +1,21 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
-# Planned
+## Release 3.12.0 of the Registrar Portal Service (RP)
+### Features
+- Reporting on incentive agreement data
+### Bug fixes
+- Error handling when attempting to change domain owner to registrant with expired ID control
+- Remove incorrect display of pending waiting list requests
+- Portal users with payer role unable to update prepaid account notification thresholds
+- Error when attempting to perform payments to prepaid account
+- Minor error and layout corrections
 
 ## Release 3.11.0 of the Registrar Portal Service (RP)
 ### Features
 - Known issue 2142: Allow transfer to registrar handling without triggering ID control
-### Big fixes
+### Bug fixes
 - Known issue 2147: Error when attempting renew via registrar portal
 - Various minor layout and bug fixes
-
-# Completed
 
 ## Release 3.10.0 of the Registrar Portal Service (RP)
 - Known issue 1956: Enable registrar alerts on prepaid balance
