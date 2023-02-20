@@ -1,5 +1,12 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
+## Release 3.13.0 of the Registrar Portal
+### Features
+* Remove option to select paper invoice (RP)
+### Bug fixes
+* Known issue #2193: Missing receipt when completing payments to prepaid account
+* Minor error and layout corrections
+
 ## Release 3.12.0 of the Registrar Portal Service (RP)
 ### Features
 - Reporting on incentive agreement data
