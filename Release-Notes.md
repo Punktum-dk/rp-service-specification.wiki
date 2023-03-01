@@ -1,5 +1,11 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
+## Release 3.14.0 of the Registrar Portal
+### Features
+* Added new report "Incentive Potential"
+### Bug fixes
+* Minor error and layout corrections
+
 ## Release 3.13.0 of the Registrar Portal
 ### Features
 * Remove option to select paper invoice
