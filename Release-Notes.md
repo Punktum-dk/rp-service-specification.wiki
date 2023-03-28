@@ -1,5 +1,11 @@
 These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
+## Release 3.14.1 of the Registrar Portal
+### Bug fixes
+* Known Issue #2420: Error updating contact secondary email 
+* Improved handling of contact information sync with Danish business registry (CVR)
+* Various minor error and layout corrections
+
 ## Release 3.14.0 of the Registrar Portal
 ### Features
 * Added new report "Incentive Potential"
