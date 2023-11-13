@@ -1,12 +1,10 @@
-# DK Hostmaster RP Service Wiki
+# Punktum DK A/S Registrar Portal (RP)
 
-This Wiki is aimed at supporting the RP Service specification.
+This Wiki is aimed at supporting the RP service specification.
 
 ## Service Deployment
 
-| RP              | Production    | Sandbox       |
+| Environment     | Version       | Release Date  |
 | --------------- | ------------- | ------------- |
-| Service version | [3.1.0](https://github.com/DK-Hostmaster/rp-service-specification/wiki/Release-Notes#release-310-of-the-registrar-portal-service-rp) | [3.1.0](https://github.com/DK-Hostmaster/rp-service-specification/wiki/Release-Notes#release-310-of-the-registrar-portal-service-rp) |
-| Specification revision | [3.1](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.1) | [3.1](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.1) |
-
-:arrow_heading_down: indicates a service/component version is falling behind
+| Production      | [3.16.0](https://github.com/Punktum-dk/rp-service-specification/wiki/Release-Notes#release-3160-of-the-registrar-portal-service-rp) | 15-11-2023 |
+| Sandbox         | [3.16.0](https://github.com/Punktum-dk/rp-service-specification/wiki/Release-Notes#release-3160-of-the-registrar-portal-service-rp) | 15-11-2023 |

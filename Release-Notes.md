@@ -1,25 +1,43 @@
-These are the release notes for the DK Hostmaster Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
+These are the release notes for the Punktum dk A/S Registrar Portal Service (RP), they are added here to support the service specification to which they are related.
 
-## Release 3.14.1 of the Registrar Portal
+## Release 3.16.0 
+### Features
+* Feature request #2263: Enable registrars to define which EPP service user should be default recipient of all poll messages
+### Bug fixes
+* Various minor error and layout corrections
+
+## Release 3.15.1
+### Bug fixes
+* Various minor error and layout corrections
+
+## Release 3.15.0
+### Features
+* Change company name from DK Hostmaster A/S to Punktum dk A/S
+* Introducing additional properties on registrar public information setup
+### Bug fixes
+* Timeout when removing DNSSEC keys
+* Various minor error and layout corrections
+
+## Release 3.14.1 
 ### Bug fixes
 * Known Issue #2420: Error updating contact secondary email 
 * Improved handling of contact information sync with Danish business registry (CVR)
 * Various minor error and layout corrections
 
-## Release 3.14.0 of the Registrar Portal
+## Release 3.14.0 
 ### Features
 * Added new report "Incentive Potential"
 ### Bug fixes
 * Minor error and layout corrections
 
-## Release 3.13.0 of the Registrar Portal
+## Release 3.13.0 
 ### Features
 * Remove option to select paper invoice
 ### Bug fixes
 * Known issue #2193: Missing receipt when completing payments to prepaid account
 * Minor error and layout corrections
 
-## Release 3.12.0 of the Registrar Portal Service (RP)
+## Release 3.12.0 
 ### Features
 - Reporting on incentive agreement data
 ### Bug fixes
@@ -29,19 +47,19 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Error when attempting to perform payments to prepaid account
 - Minor error and layout corrections
 
-## Release 3.11.0 of the Registrar Portal Service (RP)
+## Release 3.11.0 
 ### Features
 - Known issue 2142: Allow transfer to registrar handling without triggering ID control
 ### Bug fixes
 - Known issue 2147: Error when attempting renew via registrar portal
 - Various minor layout and bug fixes
 
-## Release 3.10.0 of the Registrar Portal Service (RP)
+## Release 3.10.0 
 - Known issue 1956: Enable registrar alerts on prepaid balance
 - Internal workflow improvements
 - Various minor layout and error corrections
 
-## Release 3.9.0 of the Registrar Portal Service (RP)
+## Release 3.9.0 
 - Improvements related to domain restore
 - Invoice specifications not accessible in registrar portal [known issue #1981]
 - Using external source for validation of EAN number (electonic invoice address for public Danish, Greenland og Faeroese institutions)
@@ -49,24 +67,24 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Internal redelegation failing
 - Various minor layout and error corrections
 
-## Release 3.8.0 of the Registrar Portal Service (RP)
+## Release 3.8.0 
 
 - Customer support form embedded in portal
 - Asynchronous processing of creating, updating and deleting portal and service users
 - Not possible to update contact information or contact details
 - Various minor layout and error corrections
 
-## Release 3.7.0 of the Registrar Portal Service (RP)
+## Release 3.7.0 
 
 - Enable usage of alternate registrar email for receiving financial documents [known issue #10511]
 
-## Release 3.6.0 of the Registrar Portal Service (RP)
+## Release 3.6.0 
 
 - Allow only cancellation on todays date for non-activated domains
 - Bug fix related to account and portfolio reporting
 - Various minor layout and error corrections
 
-## Release 3.5.0 of the Registrar Portal Service (RP)
+## Release 3.5.0 
 
 - Improvements to existing user match on user creation (RP)
 - Enable auto/force option on user creation (RP)
@@ -74,13 +92,13 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Error on Authinfo tokens issued for domains with VID service (RP - known issue #11489)
 - Various minor layout and error corrections (RP)
 
-## Release 3.4.0 of the Registrar Portal Service (RP)
+## Release 3.4.0 
 
 - Required changes to support upgraded database infrastructure
 - Improved payment setting handling
 - Various minor layout and error corrections
 
-## Release 3.3.0 of the Registrar Portal Service (RP)
+## Release 3.3.0 
 
 - Some registrars are lacking the ability to add name servers and name server administrators to their registrar account in the registrar portal. This is when no WHOIS handle pointing to name server administrator is linked to their account. [known issue #9941]
 - Correction of file handling when downloading invoices
@@ -88,7 +106,7 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Receipt to former nameserver administrator on completed redelegation
 - Various minor layout and error corrections
 
-## Release 3.2.0 of the Registrar Portal Service (RP)
+## Release 3.2.0 
 
 - Allow manual renewal up to the expiration date for a domain [known issue #10288]
 - Correction of error in RP when attempting to redelegate domain to 3 or more nameservers, where 1 nameserver is inactive
@@ -97,7 +115,7 @@ These are the release notes for the DK Hostmaster Registrar Portal Service (RP),
 - Various minor layout and error corrections
 
 
-## Release 3.1.0 of the Registrar Portal Service (RP)
+## Release 3.1.0 
 
 A feature and bug fix release
 
@@ -107,9 +125,9 @@ A feature and bug fix release
 
 - We have adjusted the business rules in relation to editing registrants under registrar management, so this is now possible via EPP and the registrar portal (RP) as the proxy role. This addresses the issue on the "[Known Issues](https://www.dk-hostmaster.dk/en/known-issues)" list, identified as \#9944
 
-- For the same feature (above) we have disabled the notification from DK Hostmaster to the registrant, any necessary communication is expected handled by the registrar
+- For the same feature (above) we have disabled the notification from Punktum dk A/S to the registrant, any necessary communication is expected handled by the registrar
 
-- We have improved the authorization token format. This addresses [the related issue listed on our roadmap](https://github.com/DK-Hostmaster/Roadmap/issues/40). The format and feature has been added to the [RP service specifcation version 3.1](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.1). Do note the implementation is backwards compatible so already issued and active authorizations are still supported
+- We have improved the authorization token format. The format and feature has been added to the [RP service specifcation version 3.1](https://github.com/Punktum-dk/rp-service-specification/tree/3.1). Do note the implementation is backwards compatible so already issued and active authorizations are still supported
 
 - We have disabled the ability to do a change of registrant to the existing registrant, so an error message is displayed instead
 
@@ -121,7 +139,7 @@ A feature and bug fix release
 
 - In addition some GUI and text adjustments to explicitly clarify the use of the term 'transfer'
 
-## Release 3.0.6 of the Registrar Portal Service (RP)
+## Release 3.0.6 
 
 This is a minor bug fix release, it addresses:
 
@@ -129,7 +147,7 @@ This is a minor bug fix release, it addresses:
 
 - The status of cancelled for a domain name was missing as a search criteria, it has now been added
 
-## Release 3.0.5 of the Registrar Portal Service (RP)
+## Release 3.0.5 
 
 This is a minor bug fix release, it addresses:
 
@@ -147,25 +165,25 @@ This is a minor bug fix release, it addresses:
 
 - UI improvement to status indication in domain listing
 
-## Release 3.0.4 of the Registrar Portal Service (RP)
+## Release 3.0.4 
 
 This in a minor bug fix release
 
 - In the Registrar portal archived account transactions showed nothing if start or end dates for the query are changed, this has now been addressed
 
-## Release 3.0.3 of the Registrar Portal Service (RP)
+## Release 3.0.3 
 
 This is an major bug fix release
 
 - It addresses the issue with lacking ability to enable 2FA (2-factor authentication) for both single users and on policy level for the registrar account
 
-## Release 3.0.2 of the Registrar Portal Service (RP)
+## Release 3.0.2 
 
 This is a minor maintenance release
 
 - Removing obsolete email address and fax number from website footer and other relevant places
 
-## Release 3.0.1 of the Registrar Portal Service (RP)
+## Release 3.0.1 
 
 This is a minor bug fix release, with primarily language and text corrections
 
@@ -173,17 +191,17 @@ This is a minor bug fix release, with primarily language and text corrections
 - The listing products would contain Danish, this has been corrected to English, since RP only supports English
 - The error message for the PowerBI integration was emitted in Danish, this has been corrected to English, since RP only supports English
 
-## Release 3.0.0 of the Registrar Portal Service (RP)
+## Release 3.0.0 
 
-This major release primarily introduces support for registrar/registrant management model. The article "[New basis for collaboration between registrars and DK Hostmaster](https://www.dk-hostmaster.dk/en/new-basis-collaboration-between-registrars-and-dk-hostmaster)" outlines the overall concept.
+This major release primarily introduces support for registrar/registrant management model.
 
-Secondarily the release introduces a new process for changing name servers for a domain name registered with the DK Hostmaster registry.
+Secondarily the release introduces a new process for changing name servers for a domain name registered with the Punktum dk registry.
 
 More specific details are listed below.
 
-- The domain name registration/application form has been extended with the ability to specify management model, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.0#domain-name-application)
+- The domain name registration/application form has been extended with the ability to specify management model, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/Punktum-dk/rp-service-specification/tree/3.0#domain-name-application)
 
-- The domain name registration/application form has been extended with the ability to specify renewal policy, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/DK-Hostmaster/rp-service-specification/tree/3.0#domain-name-application)
+- The domain name registration/application form has been extended with the ability to specify renewal policy, it can be overridden per application, else it will use the default set for the registrar account (see below). See the [RP Service Specification](https://github.com/Punktum-dk/rp-service-specification/tree/3.0#domain-name-application)
 
 - The registrar can specify the default management model for domain name applications, it can be overridden as mentioned above, else it will use the default specified on the registrar account. The standard default is registrant management, since this is the management model used prior to the introduction. It can be changed at the registrars convenience
 
