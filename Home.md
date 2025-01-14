@@ -3,6 +3,15 @@
 ## Release Notes
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
+## Registrar Portal Version 3.18.0
+With this updates it will no longer be possible to submit domain applications without indicating the registrants acceptance of Punktum dk terms and condition.
+
+Additionally the following changes are included:
+
+• Improvements to contact data creation and validation
+• Add DNSSEC algorithms 15 and 16
+• Various minor bug fixes and improvements
+
 ## Registrar Portal Version 3.17.0 
 ### Features
 * Enable graceful locking of user on failed login. Instead of locking the user 24 hours before new login can be completed, the locking period now starts with n minutes and is gradually increased based on number of failed attempts
