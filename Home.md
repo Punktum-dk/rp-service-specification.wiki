@@ -4,13 +4,14 @@
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
 ## Registrar Portal Version 3.18.0
-With this updates it will no longer be possible to submit domain applications without indicating the registrants acceptance of Punktum dk terms and condition.
-
-Additionally the following changes are included:
-
-• Improvements to contact data creation and validation
-• Add DNSSEC algorithms 15 and 16
-• Various minor bug fixes and improvements
+### Features
+* The date of the registrants acceptance of Punktum dk's terms for the right to use a .dk domain has now been made required when submitting domain applications.
+* The billing contact role is now transferred to the REG-handle when linking a WHOIS handle that has the billing contact role for one or more domain names
+* Improved editing of contact addresses
+* Improved creation and validation of new contacts
+### Bug fixes
+* Missing DNSSEC algorithms 15 and 16 labels
+* Various minor bug fixes and improvements
 
 ## Registrar Portal Version 3.17.0 
 ### Features
