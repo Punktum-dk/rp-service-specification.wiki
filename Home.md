@@ -3,6 +3,23 @@
 ## Release Notes
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
+## Registrar Portal Version 4.1.0
+### Release Date: 17-09-2025
+### Features
+* The date of the registrants acceptance of Punktum dk's terms for the right to use a .dk domain is now mandatory when completing the change of registrant proces.
+### Bug fixes
+* Various minor bug fixes and improvements
+
+## Registrar Portal Version 4.0.0
+### Release Date: 27-05-2025
+### Features
+As part of this upgrade, the Registrar Portal service will be migrated to a modernized infrastructure. This new setup is a significant step forward, as it will allow us to:
+* Enhance Performance and Maintainability: Streamline operations and facilitate future updates.
+* Accelerate Improvements: Manage poll message content through configuration, allowing a faster turnaround on bug fixes and feature enhancements, including upcoming NIS2-related functionality.
+* Increase Flexibility: Deliver faster improvements and bug fixes to existing features.
+### Bug fixes
+* Various minor bug fixes and improvements
+
 ## Registrar Portal Version 3.18.0
 ### Features
 * The date of the registrants acceptance of Punktum dk's terms for the right to use a .dk domain has now been made required when submitting domain applications.
