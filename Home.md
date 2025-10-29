@@ -9,6 +9,7 @@ These are the release notes for the Punktum dk Registrar Portal. The service spe
 * Allow usage of REG-handles as proxy and name server administrator
 * Ability to specify sole proprietorship status on registrar handled contacts
 * Select preferred communication channel (email and/or epp poll) for specific message types
+* Syntax validation of phone numbers added to contact create and contact update flows
 ### Bug fixes
 * Various minor bug fixes and improvements
 
