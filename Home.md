@@ -3,6 +3,15 @@
 ## Release Notes
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
+## Registrar Portal Version 4.2.0
+### Release Date: 30-10-2025
+### Features
+* Allow usage of REG-handles as proxy and name server administrator
+* Ability to specify sole proprietorship status on registrar handled contacts
+* Select preferred communication channel (email and/or epp poll) for specific message types
+### Bug fixes
+* Various minor bug fixes and improvements
+
 ## Registrar Portal Version 4.1.0
 ### Release Date: 17-09-2025
 ### Features
