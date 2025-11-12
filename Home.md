@@ -4,7 +4,7 @@
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
 ## Registrar Portal Version 4.3.0
-### Release Date: 13-11-2025
+### Release Date: 20-11-2025
 ### Features
 Simplification of portal user privilege groups. The current 6 different roles; administrator, registrar, registrant, proxy, billing contact and name server management, will be converted into three groups:
 
