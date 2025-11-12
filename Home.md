@@ -3,6 +3,18 @@
 ## Release Notes
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
+## Registrar Portal Version 4.3.0
+### Release Date: 13-11-2025
+### Features
+Simplification of portal user privilege groups. The current 6 different roles; administrator, registrar, registrant, proxy, billing contact and name server management, will be converted into three groups:
+
+* Administration - this privilege group gives full access to the portal. Managing registrar account details, portfolio and accounting.
+* Portfolio management - this privilege group gives access to manage the portfolio and accounting functions. Registrar account management excluded.
+* Accounting - this privilege group gives access to manage accounting functions. Registrar account and portfolio management excluded.
+
+With the transition to privilege groups, linked users will no longer have access to manage the objects to which they are linked.
+To continue managing the objects in RP/EPP that are currently associated with a linked user, the roles on the object must be taken over by the REG handle.
+
 ## Registrar Portal Version 4.2.0
 ### Release Date: 30-10-2025
 ### Features
