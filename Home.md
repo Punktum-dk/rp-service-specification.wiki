@@ -3,6 +3,14 @@
 ## Release Notes
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
+## Registrar Portal Version 4.4.0
+### Release Date: 14-01-2026
+### Features
+* Selection of preferred verification model (registrar/registry) on the registrar account
+* Addition of verification elements in the web based contact and domain creation and display flows
+### Bug fixes
+* Various minor bug fixes and improvements
+
 ## Registrar Portal Version 4.3.0
 ### Release Date: 20-11-2025
 ### Features
