@@ -3,6 +3,45 @@
 ## Release Notes
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
+## Registrar Portal Version 4.8.0
+### Release Date: 01-07-2026
+### Features
+* Fast track transfer program: registrars can register an endpoint URL and API key, activate the program and test transfers with their own registrar handled domain names
+* Registrar public information extended with starting prices for registration, renewal and transfer in a chosen currency, and whether the registrar uses resellers
+* Registration price is required when taking part in Punktum dk's referral program
+* The "Registrar management" service is no longer shown in the registrar public information
+* New domain status label: "Suspended - temporary restoration not approved"
+### Bug fixes
+* Various minor bug fixes and improvements
+
+## Registrar Portal Version 4.7.0
+### Release Date: 05-05-2026
+### Features
+* New help texts explaining the use of the primary and secondary email, and which email is published in WHOIS
+* DS record digest help text updated to cover digest types 2 (SHA-256) and 4 (SHA-384) only
+### Bug fixes
+* Layout and wording on the domain renewal receipt
+* Error when creating a contact that matches an existing user
+
+## Registrar Portal Version 4.6.0
+### Release Date: 19-03-2026
+### Features
+* Pre-release of feature changes related to new administration model:
+  - New domain names are registered and renewed for one year only
+  - All domain names are registrar handled, the registrant handled option is removed
+  - Change of registration period is no longer available
+### Bug fixes
+* Company address not shown after CVR lookup on the contact form
+
+## Registrar Portal Version 4.5.0
+### Release Date: 11-02-2026
+### Features
+* Contacts with a pending email change now show the new email, its expiry date and who is responsible for verifying it (registrar or registry)
+* Email verification status shown on contact details
+### Bug fixes
+* Wrong requester name in DS record notifications
+* Various minor bug fixes and improvements
+
 ## Registrar Portal Version 4.4.0
 ### Release Date: 14-01-2026
 ### Features
