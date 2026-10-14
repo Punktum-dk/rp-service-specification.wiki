@@ -3,6 +3,16 @@
 ## Release Notes
 These are the release notes for the Punktum dk Registrar Portal. The service specification can be found here: https://github.com/Punktum-dk/rp-service-specification
 
+## Registrar Portal Version 4.10.0
+### Release Date: 13-10-2026
+### Features
+* Fast track transfer program: test transfers include the user's ID validation status, which can be chosen on the test page
+* New address search for Danish addresses when creating and editing contacts
+
+## Registrar Portal Version 4.9.0
+### Release Date: 30-09-2026
+Minor bug fixes and improvements.
+
 ## Registrar Portal Version 4.8.0
 ### Release Date: 01-07-2026
 ### Features
